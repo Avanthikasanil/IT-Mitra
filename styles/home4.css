@@ -1,0 +1,859 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.nave-hm4 {
+    background-image: url('../images/Rectangle\ 2\ \(2\).png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 662px;
+    width: 100%;
+}
+
+.naveb-hm4 {
+    display: flex;
+    justify-content: space-around;
+    background-color: transparent;
+    padding-top: 20px;
+}
+
+.navebar4 img {
+    width: 150px;
+}
+
+.nav-list4 a {
+    text-decoration: none;
+    color: white;
+    font-family: Poppins;
+}
+
+.nav-list4 {
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+}
+
+.next-hm4 button {
+    background-color: #005653;
+    border-radius: 10px;
+    border: none;
+    height: 30px;
+    width: 70px;
+}
+
+.next-hm4 a {
+    color: white;
+    text-decoration: none;
+}
+
+.prev-hm4 button {
+    background-color: #005653;
+    border-radius: 10px;
+    border: none;
+    height: 30px;
+    width: 70px;
+}
+
+.prev-hm4 a {
+    color: white;
+    text-decoration: none;
+}
+
+/******body1******/
+.text-hm4 h1 {
+    font-family: Baloo;
+    font-size: 80px;
+    color: white;
+    line-height: 80px;
+}
+
+.text-hm4 p {
+    font-family: Roboto;
+    font-size: 23px;
+    color: white;
+}
+
+.button1-hm4 button {
+    background-color: #01DC82;
+    border: none;
+    border-radius: 25px;
+    height: 35px;
+    width: 115px;
+    margin-top: 20px;
+    color: white;
+}
+
+.text-hm4 {
+    margin-left: 20%;
+    padding-top: 10%;
+}
+
+/********body2*****/
+.body2-hm4 {
+    width: 100%;
+    background-image: url('../images/backgrond.png');
+    height: 800px;
+    margin-top: -13%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.relative-class-hm4 {
+    position: relative;
+    width: 500px;
+    height: 400px;
+}
+
+.relative-class-hm4 img {
+    margin-top: 190px;
+    margin-left: 200px;
+}
+
+.absolute-class-hm4 {
+    position: absolute;
+    width: 300px;
+    height: 280px;
+}
+
+.absolute-class-hm4 img {
+    margin-left: 525px;
+    padding-top: 70px;
+}
+
+.aboutus-hm4 {
+    text-align: right;
+    padding-right: 105px;
+    margin-top: -160px;
+}
+
+.aboutus-hm4 h1 {
+    font-family: Baloo;
+    font-size: 60px;
+    color: #005653;
+}
+
+.aboutus-hm4 p {
+    color: #666666;
+    font-family: Roboto;
+    font-size: 17px;
+}
+
+/******body3*****/
+.body3-hm4 {
+    max-height: 600px;
+    width: 100%;
+}
+
+.sec3-hm4 {
+    background-color: #005653;
+    min-height: 500px;
+}
+
+.bacimg-hm4 {
+    position: relative;
+    min-height: 500px;
+    z-index: 1;
+}
+
+.bacimg-hm4::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: url('../images/lines22.png') no-repeat center center;
+    background-size: cover;
+    opacity: 0.1;
+    /* 10% opacity */
+    z-index: -1;
+}
+
+.whymitra-hm4 {
+    width: 100%;
+}
+
+.why-sec4 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.why-sect4 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.whymitra-hm4 img {
+    opacity: 1 !important;
+}
+
+.whymitra-hm4 h1 {
+    font-family: Poppins;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.img-why4 img {
+    max-width: 60px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.img-why4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.para-why4 {
+    color: white;
+    font-family: poppins;
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.why-sec44 {
+    padding: 100px;
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: -55px;
+}
+
+/*****body4*****/
+.body4-hm4 {
+    width: 100%;
+    background-image: url('../images/image\ 3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.all-service4 {
+    align-items: center;
+    justify-content: center;
+    gap: 29px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.body4-hm4 h1 {
+    font-family: Baloo;
+    font-size: 60px;
+    line-height: 100%;
+    font-weight: 600;
+    text-align: center;
+    padding: 40px;
+    color: #005653;
+}
+
+.img-service4 {
+    height: auto;
+    max-width: 50px;
+    padding: 60px;
+    padding-top: 0%
+}
+
+.services-hm4 {
+    box-shadow: 1px 1px 16px rgba(0, 0, 0, 0.183);
+    height: 150px;
+    width: 180px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 2%;
+}
+
+.services-hm4 h6 {
+    font-family: Roboto;
+    font-size: 15px;
+}
+
+.services-hm4 p {
+    font-family: Roboto;
+    font-size: 11px;
+    color: #666666;
+}
+
+.text-service4 {
+    margin-top: -40px;
+}
+
+.sec-grid4 {
+    display: flex;
+    justify-content: center;
+    gap: 29px;
+    margin-top: 50px;
+    padding-bottom: 50px;
+}
+
+/************body5***********/
+.body5-hm4 {
+    background-color: #FCF4EE;
+    width: 100%;
+    background-image: url('../images/Rectangle\ 10.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 714px;
+}
+
+.map-cities4 {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.body5-hm4 h1 {
+    font-family: Baloo;
+    font-size: 50px;
+    color: #005653;
+    text-align: center;
+}
+
+.body5-hm4 p {
+    font-family: Roboto;
+    font-size: 20px;
+    text-align: center;
+    color: #666666;
+}
+
+.map-hm4 {
+    width: 400px;
+    height: 350px;
+}
+
+.cities-operate4 {
+    margin-top: 25px;
+}
+
+.cities1-hm4 {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.cities2-hm4 {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.cities3-hm4 {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.img-hm4 {
+    width: 30px;
+    height: 30px;
+    padding: 10px;
+}
+
+.cities-hm4 h6 {
+    font-family: Roboto;
+    font-size: 18px;
+    line-height: 35px;
+    color: #000000;
+}
+
+.cities-hm4 p {
+    color: #666666;
+    font-family: Roboto;
+    font-size: 13px;
+    line-height: 15px;
+}
+
+.banglore4 {
+    border-radius: 50%;
+    background-color: #54A7FD;
+    height: 50px;
+    width: 50px;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.pune {
+    background-color: #FBD200;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    margin-left: 40px;
+}
+
+.Mumbai4 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #7F70FF;
+    margin-left: 40px;
+}
+
+.hydrabad4 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #D175EC;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.chennai4 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #FF8183;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.Chandigarh4 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #FFA43A;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.ahmadabad4 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #54A7FD;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.indore4 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #01DC82;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.kochi4 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #DCB901;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.kolkata4 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #96DC01;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.coimbatore4 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #F66A2E;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.group-hm4 {
+    width: 100%;
+}
+
+.group-hm4 img {
+    height: 145px;
+}
+
+/*****body6****/
+.body6-hm4 {
+    width: 100%;
+    height: 600px;
+    background-image: url('../images/news.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.last-hm4 {
+    display: flex;
+    flex-direction: column;
+}
+
+.left-right4 {
+    display: flex;
+    justify-content: space-between;
+}
+
+textarea {
+    width: 99%;
+    height: 80px;
+    border-radius: 3px;
+}
+
+.left-hm4 input {
+    border: none;
+    width: 180px;
+    height: 25px;
+    border-radius: 3px;
+}
+
+.right-hm4 input {
+    border: none;
+    width: 180px;
+    height: 25px;
+    border-radius: 3px;
+}
+
+.form-hm4 {
+    color: white;
+    font-family: Poppins;
+    font-size: 15px;
+    width: 500px;
+    height: 450px;
+    margin-left: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-hm4 h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.button2-hm4 {
+    background-color: #01DC82;
+    border: none;
+    border-radius: 20px;
+    height: 35px;
+    width: 100px;
+}
+
+.button2-hm4 a {
+    color: white;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 15px;
+}
+
+.form-content4 {
+    padding: 30px;
+    background-color: rgba(0, 86, 83, 0.8);
+    margin-top: 140px;
+}
+
+/*****footer******/
+.body7-hm4 {
+    background-color: #FFFFFF;
+    width: 100%;
+    height: 150px;
+}
+
+.flogos-hm4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    padding-top: 30px;
+}
+
+.flogo-hm4 img {
+    width: 50%;
+    height: 50%;
+    padding: 12px;
+}
+
+.body7-hm4 p {
+    font-family: Roboto;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/************media***************/
+/*********MOBILE***********/
+@media screen and (max-width: 576px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .nav-list4 {
+        display: none;
+        flex-direction: column;
+        background-color: white;
+        position: absolute;
+        top: 80px;
+        right: 0;
+        width: 50%;
+        padding: 10px 0;
+        z-index: 999;
+        text-align: center;
+    }
+
+    .nav-list4 a {
+        text-decoration: none;
+        color: black;
+        font-family: Poppins;
+    }
+
+    #menu-toggle:checked~.nav-list4 {
+        display: flex;
+    }
+
+    .hamburger4 {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        top: 25px;
+        right: 20px;
+    }
+
+    .navebar4 {
+        height: auto;
+        width: 100%;
+    }
+
+    .nave-hm4 {
+        height: 320px;
+    }
+
+    .body2-hm4 {
+        margin-top: -44%;
+    }
+
+    .relative-class-hm4 img {
+        width: 50%;
+        margin-left: 60px;
+        margin-top: 250px;
+    }
+
+    .absolute-class-hm4 img {
+        width: 50%;
+        margin-left: 240px;
+        padding-top: 0;
+        margin-top: 3px;
+    }
+
+    .aboutus-hm4 {
+        padding-right: 0;
+    }
+
+    .aboutus-hm4 h1 {
+        margin-top: 90%;
+        text-align: center;
+    }
+
+    .aboutus-hm4 p {
+        text-align: left;
+    }
+
+    .whymitra-hm4 {
+        margin-top: 90%;
+    }
+
+    .why-sec4 {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: center;
+    }
+
+    .why-sect4 {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: center;
+    }
+
+    .body3-hm4 {
+        max-height: 950px;
+    }
+
+    .all-service4 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sec-grid4 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cities1-hm4 {
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+
+    .cities2-hm4 {
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+
+    .cities3-hm4 {
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+
+    .map-cities4 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .body5-hm4 {
+        height: fit-content;
+    }
+
+    .form-hm4 {
+        width: 90%;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    .form-content4 {
+        padding: 20px;
+        background-color: rgba(0, 86, 83, 0.85);
+    }
+
+    .left-right4 {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .left-hm4 input,
+    .right-hm4 input,
+    textarea {
+        width: 70%;
+        font-size: 14px;
+        height: 15px;
+    }
+
+    .button2-hm4 {
+        width: 70%;
+        height: 30px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (min-width: 577px) and (max-width: 768px) {
+    .hamburger4 {
+        display: none;
+    }
+
+    .body2-hm4 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        margin-top: -30%;
+    }
+
+    .relative-class-hm4 img {
+        width: 50%;
+        margin-top: 50%;
+    }
+
+    .absolute-class-hm4 img {
+        width: 50%;
+        margin: 100% auto;
+    }
+
+    .aboutus-hm4 p {
+        text-align: center;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .aboutus-hm4 h1 {
+        margin-top: 60%;
+    }
+
+    .form-hm4 {
+        width: 90%;
+        max-width: 450px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+    }
+
+    .form-content4 {
+        padding: 20px;
+        background-color: rgba(0, 86, 83, 0.85);
+        margin-top: 60px;
+        width: 100%;
+    }
+
+    .form-content4 h1 {
+        font-size: 28px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .left-right4 {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .left-hm4 input,
+    .right-hm4 input,
+    textarea {
+        width: 100%;
+        height: 20px;
+        font-size: 14px;
+    }
+
+    textarea {
+        height: 40px;
+    }
+
+    .button2-hm4 {
+        margin-top: 10px;
+        width: 35%;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    .button2-hm4 a {
+        display: block;
+        text-align: center;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    .map-cities4 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .body5-hm4 {
+        height: fit-content;
+    }
+}

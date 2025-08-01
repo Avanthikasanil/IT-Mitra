@@ -1,0 +1,758 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.nave-hm5 {
+    background-image: url('../images/parent-hm5.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 662px;
+    width: 100%;
+}
+
+.naveb-hm5 {
+    display: flex;
+    justify-content: space-around;
+    background-color: transparent;
+    padding-top: 20px;
+}
+
+.navebar5 img {
+    width: 150px;
+}
+
+.nav-list5 a {
+    text-decoration: none;
+    color: white;
+    font-family: Poppins;
+}
+
+.nav-list5 {
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+}
+
+.next-hm5 button {
+    background-color: #005653;
+    border-radius: 10px;
+    border: none;
+    height: 30px;
+    width: 70px;
+}
+
+.next-hm5 a {
+    color: white;
+    text-decoration: none;
+}
+
+.prev-hm5 button {
+    background-color: #005653;
+    border-radius: 10px;
+    border: none;
+    height: 30px;
+    width: 70px;
+}
+
+.prev-hm5 a {
+    color: white;
+    text-decoration: none;
+}
+
+/******body1******/
+.text-hm5 h1 {
+    font-family: Open Sans;
+    font-size: 65px;
+    color: white;
+    line-height: 80px;
+}
+
+.text-hm5 p {
+    font-family: Roboto;
+    font-size: 23px;
+    color: white;
+}
+
+.button1-hm5 button {
+    background-color: #01DC82;
+    border: none;
+    border-radius: 25px;
+    height: 35px;
+    width: 115px;
+    margin-top: 20px;
+    color: white;
+}
+
+.text-hm5 {
+    margin-left: 20%;
+    padding-top: 10%;
+}
+
+/********body2*****/
+.body2-hm5 {
+    width: 100%;
+    background-image: url('../images/backgrond.png');
+    height: 800px;
+    margin-top: -13%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.relative-class-hm5 {
+    position: relative;
+    width: 500px;
+    height: 400px;
+}
+
+.relative-class-hm5 img {
+    margin-top: 55%;
+    margin-left: 200px;
+}
+
+.aboutus-hm5 {
+    text-align: right;
+    padding-right: 105px;
+    margin-top: -160px;
+}
+
+.aboutus-hm5 h1 {
+    font-family: Baloo;
+    font-size: 60px;
+    color: #005653;
+}
+
+.aboutus-hm5 p {
+    color: #666666;
+    font-family: Open Sans;
+    font-size: 17px;
+}
+
+/******body3*****/
+.body3-hm5 {
+    max-height: 600px;
+    width: 100%;
+}
+
+.sec3-hm5 {
+    background-color: #005653;
+    min-height: 500px;
+}
+
+.bacimg-hm5 {
+    position: relative;
+    min-height: 500px;
+    z-index: 1;
+}
+
+.bacimg-hm5::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: url('../images/lines22.png') no-repeat center center;
+    background-size: cover;
+    opacity: 0.1;
+    /* 10% opacity */
+    z-index: -1;
+}
+
+.whymitra-hm5 {
+    width: 100%;
+}
+
+.why-sec5 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.why-sect5 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.whymitra-hm5 img {
+    opacity: 1 !important;
+}
+
+.whymitra-hm5 h1 {
+    font-family: Poppins;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.img-why5 img {
+    max-width: 60px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.img-why5 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.para-why5 {
+    color: white;
+    font-family: poppins;
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.why-sec55 {
+    padding: 100px;
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: -55px;
+}
+
+/*****body4*****/
+.body4-hm5 {
+    width: 100%;
+    background-image: url('../images/image\ 3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.all-service5 {
+    align-items: center;
+    justify-content: center;
+    gap: 29px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.body4-hm5 h1 {
+    font-family: Baloo;
+    font-size: 60px;
+    line-height: 100%;
+    font-weight: 600;
+    text-align: center;
+    padding: 40px;
+    color: #005653;
+}
+
+.img-service5 {
+    height: auto;
+    max-width: 50px;
+    padding: 60px;
+    padding-top: 0%
+}
+
+.services-hm5 {
+    box-shadow: 1px 1px 16px rgba(0, 0, 0, 0.183);
+    height: 150px;
+    width: 180px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 2%;
+}
+
+.services-hm5 h6 {
+    font-family: Roboto;
+    font-size: 15px;
+}
+
+.services-hm5 p {
+    font-family: Roboto;
+    font-size: 11px;
+    color: #666666;
+}
+
+.text-service5 {
+    margin-top: -40px;
+}
+
+.sec-grid5 {
+    display: flex;
+    justify-content: center;
+    gap: 29px;
+    margin-top: 50px;
+    padding-bottom: 50px;
+}
+
+/****body5******/
+.body5-hm5 {
+    background-color: #FCF4EE;
+    width: 100%;
+    background-image: url('../images/Rectangle\ 10.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 662px;
+}
+
+.map-cities5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 100px;
+}
+
+.body5-hm5 h1 {
+    font-family: Baloo;
+    font-size: 50px;
+    color: #005653;
+    text-align: center;
+}
+
+.map-hm5 {
+    width: 400px;
+    height: 350px;
+}
+
+.cities1-hm5 {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.img-hm5 {
+    width: 30px;
+    height: 30px;
+    padding: 10px;
+}
+
+.cities-hm5 h6 {
+    font-family: Roboto;
+    font-size: 18px;
+    line-height: 35px;
+    color: #000000;
+}
+
+.cities-hm5 p {
+    color: #666666;
+    font-family: Roboto;
+    font-size: 13px;
+    line-height: 15px;
+}
+
+.delhi5 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #7F70FF;
+    margin-left: 40px;
+}
+
+.mumbai5 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #FBD200;
+    margin-left: 40px;
+}
+
+.pune5 {
+    background-color: #FB8700;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    margin-left: 40px;
+}
+
+.para-map5 {
+    color: #FC1818;
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.group-hm5 {
+    width: 100%;
+}
+
+.group-hm5 img {
+    height: 150px;
+    padding-top: 78px;
+}
+
+/*****body6****/
+.body6-hm5 {
+    width: 100%;
+    height: 600px;
+    background-image: url('../images/lastimg-hm5.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.last-hm5 {
+    display: flex;
+    flex-direction: column;
+}
+
+.left-right5 {
+    display: flex;
+    justify-content: space-between;
+}
+
+textarea {
+    width: 99%;
+    height: 80px;
+    border-radius: 3px;
+}
+
+.left-hm5 input {
+    border: none;
+    width: 180px;
+    height: 25px;
+    border-radius: 3px;
+}
+
+.right-hm5 input {
+    border: none;
+    width: 180px;
+    height: 25px;
+    border-radius: 3px;
+}
+
+.form-hm5 {
+    color: white;
+    font-family: Poppins;
+    font-size: 15px;
+    width: 500px;
+    height: 450px;
+    margin-left: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-hm5 h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.button2-hm5 {
+    background-color: #01DC82;
+    border: none;
+    border-radius: 20px;
+    height: 35px;
+    width: 100px;
+}
+
+.button2-hm5 a {
+    color: white;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 15px;
+}
+
+.form-content5 {
+    padding: 30px;
+    background-color: rgba(0, 86, 83, 0.8);
+    margin-top: 140px;
+}
+
+/*****footer******/
+.body7-hm5 {
+    background-color: #FFFFFF;
+    width: 100%;
+    height: 150px;
+}
+
+.flogos-hm5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding-top: 30px;
+}
+
+.flogo-hm5 img {
+    width: 50%;
+    height: 50%;
+    padding: 12px;
+}
+
+.flogo-hm5 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+}
+
+.body7-hm5 p {
+    font-family: Roboto;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.hamburger5 {
+    display: none;
+}
+
+@media screen and (min-width: 577px) and (max-width: 768px) {
+
+    /* About Section */
+    .body2-hm5 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        margin-top: -30%;
+    }
+
+    .relative-class-hm5 img {
+        width: 50%;
+        margin-top: 50%;
+    }
+
+    .absolute-class-hm5 img {
+        width: 50%;
+        margin: 100% auto;
+    }
+
+    .aboutus-hm5 p {
+        text-align: center;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .aboutus-hm5 h1 {
+        margin-top: 60%;
+    }
+
+    .form-hm5 {
+        width: 90%;
+        max-width: 450px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+    }
+
+    .form-content5 {
+        padding: 20px;
+        background-color: rgba(0, 86, 83, 0.85);
+        margin-top: 60px;
+        width: 100%;
+    }
+
+    .form-content5 h1 {
+        font-size: 28px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .left-right5 {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .left-hm5 input,
+    .right-hm5 input,
+    textarea {
+        width: 100%;
+        height: 20px;
+        font-size: 14px;
+    }
+
+    textarea {
+        height: 40px;
+    }
+
+    .button2-hm5 {
+        margin-top: 10px;
+        width: 35%;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    .button2-hm5 a {
+        display: block;
+        text-align: center;
+    }
+
+    .map-cities5 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .body5-hm5 {
+        height: fit-content;
+    }
+
+    label {
+        font-size: 14px;
+    }
+}
+
+/*********MOBILE***********/
+@media screen and (max-width: 576px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .nav-list5 {
+        display: none;
+        flex-direction: column;
+        background-color: white;
+        position: absolute;
+        top: 80px;
+        right: 0;
+        width: 50%;
+        padding: 10px 0;
+        z-index: 999;
+        text-align: center;
+    }
+
+    .nav-list5 a {
+        text-decoration: none;
+        color: black;
+        font-family: Poppins;
+    }
+
+    #menu-toggle:checked~.nav-list5 {
+        display: flex;
+    }
+
+    .hamburger5 {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        top: 25px;
+        right: 20px;
+    }
+
+    .navebar5 {
+        height: auto;
+        width: 100%;
+    }
+
+    .nave-hm5 {
+        height: 320px;
+    }
+
+    .text-hm5 h1 {
+        font-size: 39px;
+        margin-top: -40px;
+    }
+
+    .body2-hm5 {
+        margin-top: -44%;
+    }
+
+    .relative-class-hm5 img {
+        width: 50%;
+        margin-left: 90px;
+        margin-top: 250px;
+    }
+
+    .absolute-class-hm5 img {
+        width: 50%;
+        margin-left: 240px;
+        padding-top: 0;
+        margin-top: 3px;
+    }
+
+    .aboutus-hm5 {
+        padding-right: 0;
+    }
+
+    .aboutus-hm5 h1 {
+        margin-top: 60%;
+        text-align: center;
+    }
+
+    .aboutus-hm5 p {
+        text-align: left;
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .whymitra-hm5 {
+        margin-top: 55%;
+    }
+
+    .why-sec5 {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: center;
+    }
+
+    .why-sect5 {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: center;
+    }
+
+    .body3-hm5 {
+        max-height: fit-content;
+    }
+
+    .all-service5 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sec-grid5 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .map-cities5 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .body5-hm5 {
+        height: fit-content;
+    }
+
+    .form-hm5 {
+        width: 80%;
+        height: 350px;
+        margin: auto;
+    }
+
+    .left-hm5 input {
+        height: 20px;
+        width: 100px;
+    }
+
+    .right-hm5 input {
+        height: 20px;
+        width: 100px;
+    }
+
+    .form-content {
+        padding: 20px;
+    }
+
+    .last-hm5 {
+        height: 80px;
+    }
+
+    .form-hm5 h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+
+    textarea {
+        width: 100%;
+    }
+
+}

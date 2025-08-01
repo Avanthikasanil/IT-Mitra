@@ -1,0 +1,857 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.nave-hm6 {
+    background-image: url('../images/Rectangle\ 2\ \(2\).png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 662px;
+    width: 100%;
+}
+
+.naveb-hm6 {
+    display: flex;
+    justify-content: space-around;
+    background-color: transparent;
+    padding-top: 20px;
+}
+
+.navebar6 img {
+    width: 150px;
+}
+
+.nav-list6 a {
+    text-decoration: none;
+    color: white;
+    font-family: Poppins;
+}
+
+.nav-list6 {
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+}
+
+.next-hm6 button {
+    background-color: #005653;
+    border-radius: 10px;
+    border: none;
+    height: 30px;
+    width: 70px;
+}
+
+.next-hm6 a {
+    color: white;
+    text-decoration: none;
+}
+
+.prev-hm6 button {
+    background-color: #005653;
+    border-radius: 10px;
+    border: none;
+    height: 30px;
+    width: 70px;
+}
+
+.prev-hm6 a {
+    color: white;
+    text-decoration: none;
+}
+
+/******body1******/
+.text-hm6 h1 {
+    font-family: Open Sans;
+    font-size: 65px;
+    color: white;
+    line-height: 80px;
+}
+
+.text-hm6 p {
+    font-family: Roboto;
+    font-size: 23px;
+    color: white;
+}
+
+.button1-hm6 button {
+    font-family: Poppins;
+    background-color: #01DC82;
+    border: none;
+    border-radius: 25px;
+    height: 35px;
+    width: 115px;
+    margin-top: 20px;
+    color: white;
+}
+
+.text-hm6 {
+    margin-left: 20%;
+    padding-top: 10%;
+}
+
+/********body2*****/
+.body2-hm6 {
+    width: 100%;
+    background-image: url('../images/backgrond.png');
+    height: 800px;
+    margin-top: -13%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.relative-class-hm6 {
+    position: relative;
+    width: 500px;
+    height: 400px;
+}
+
+.relative-class-hm6 img {
+    margin-top: 190px;
+    margin-left: 200px;
+}
+
+.aboutus-hm6 {
+    text-align: right;
+    padding-right: 105px;
+    margin-top: -160px;
+}
+
+.aboutus-hm6 h1 {
+    font-family: Baloo;
+    font-size: 60px;
+    color: #005653;
+}
+
+.aboutus-hm6 p {
+    color: #666666;
+    font-family: Roboto;
+    font-size: 17px;
+}
+
+/******body3*****/
+.body3-hm6 {
+    max-height: 600px;
+    width: 100%;
+}
+
+.sec3-hm6 {
+    background-color: #005653;
+    min-height: 500px;
+}
+
+.bacimg-hm6 {
+    position: relative;
+    min-height: 500px;
+    z-index: 1;
+}
+
+.bacimg-hm6::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: url('../images/lines22.png') no-repeat center center;
+    background-size: cover;
+    opacity: 0.1;
+    /* 10% opacity */
+    z-index: -1;
+}
+
+.whymitra-hm6 {
+    width: 100%;
+}
+
+.why-sec6 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.why-sect6 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.whymitra-hm6 img {
+    opacity: 1 !important;
+}
+
+.whymitra-hm6 h1 {
+    font-family: Poppins;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.img-why6 img {
+    max-width: 60px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.img-why6 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.para-why6 {
+    color: white;
+    font-family: poppins;
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.4;
+}
+
+.why-sec66 {
+    padding: 100px;
+    margin-left: 15%;
+    margin-right: 15%;
+    margin-top: -55px;
+}
+
+/*****body4*****/
+.body4-hm6 {
+    width: 100%;
+    background-image: url('../images/image\ 3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.all-service6 {
+    align-items: center;
+    justify-content: center;
+    gap: 29px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.body4-hm6 h1 {
+    font-family: Baloo;
+    font-size: 60px;
+    line-height: 100%;
+    font-weight: 600;
+    text-align: center;
+    padding: 40px;
+    color: #005653;
+}
+
+.img-service6 {
+    height: auto;
+    max-width: 50px;
+    padding: 60px;
+    padding-top: 0%
+}
+
+.services-hm6 {
+    box-shadow: 1px 1px 16px rgba(0, 0, 0, 0.183);
+    height: 150px;
+    width: 180px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 2%;
+}
+
+.services-hm6 h6 {
+    font-family: Roboto;
+    font-size: 15px;
+}
+
+.services-hm6 p {
+    font-family: Roboto;
+    font-size: 11px;
+    color: #666666;
+}
+
+.text-service6 {
+    margin-top: -40px;
+}
+
+.sec-grid6 {
+    display: flex;
+    justify-content: center;
+    gap: 29px;
+    margin-top: 50px;
+    padding-bottom: 50px;
+}
+
+/************body5***********/
+.body5-hm6 {
+    background-color: #FCF4EE;
+    width: 100%;
+    background-image: url('../images/Rectangle\ 10.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 714px;
+}
+
+.map-cities6 {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.body5-hm6 h1 {
+    font-family: Baloo;
+    font-size: 50px;
+    color: #005653;
+    text-align: center;
+}
+
+.body5-hm6 p {
+    font-family: Roboto;
+    font-size: 20px;
+    text-align: center;
+    color: #666666;
+}
+
+.map-hm6 {
+    width: 400px;
+    height: 350px;
+}
+
+.cities-operate6 {
+    margin-top: 25px;
+}
+
+.cities1-hm6 {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.cities2-hm6 {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.cities3-hm6 {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.img-hm6 {
+    width: 30px;
+    height: 30px;
+    padding: 10px;
+}
+
+.cities-hm6 h6 {
+    font-family: Roboto;
+    font-size: 18px;
+    line-height: 35px;
+    color: #000000;
+}
+
+.cities-hm6 p {
+    color: #666666;
+    font-family: Roboto;
+    font-size: 13px;
+    line-height: 15px;
+}
+
+.banglore6 {
+    border-radius: 50%;
+    background-color: #54A7FD;
+    height: 50px;
+    width: 50px;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.pune6 {
+    background-color: #FBD200;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    margin-left: 40px;
+}
+
+.Mumbai6 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #7F70FF;
+    margin-left: 40px;
+}
+
+.hydrabad6 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #D175EC;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.chennai6 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #FF8183;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.Chandigarh6 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #FFA43A;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.ahmadabad6 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #54A7FD;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.indore6 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #01DC82;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.kochi6 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #DCB901;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.kolkata6 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #96DC01;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.coimbatore6 {
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    border: 6px;
+    background-color: #F66A2E;
+    margin-left: 40px;
+    opacity: 15%;
+}
+
+.group-hm6 {
+    width: 100%;
+}
+
+.group-hm6 img {
+    height: 141px;
+}
+
+/*****body6****/
+.body6-hm6 {
+    width: 100%;
+    height: 600px;
+    background-image: url('../images/news.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.last-hm6 {
+    display: flex;
+    flex-direction: column;
+}
+
+.left-right6 {
+    display: flex;
+    justify-content: space-between;
+}
+
+textarea {
+    width: 99%;
+    height: 80px;
+    border-radius: 3px;
+}
+
+.left-hm6 input {
+    border: none;
+    width: 180px;
+    height: 25px;
+    border-radius: 3px;
+}
+
+.right-hm6 input {
+    border: none;
+    width: 180px;
+    height: 25px;
+    border-radius: 3px;
+}
+
+.form-hm6 {
+    color: white;
+    font-family: Poppins;
+    font-size: 15px;
+    width: 500px;
+    height: 450px;
+    margin-left: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-hm6 h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.button2-hm6 {
+    background-color: #01DC82;
+    border: none;
+    border-radius: 20px;
+    height: 35px;
+    width: 100px;
+}
+
+.button2-hm6 a {
+    color: white;
+    text-decoration: none;
+    font-family: poppins;
+    font-size: 15px;
+}
+
+.form-content6 {
+    padding: 30px;
+    background-color: rgba(0, 86, 83, 0.8);
+    margin-top: 140px;
+}
+
+/*****footer******/
+.body7-hm6 {
+    background-color: #FFFFFF;
+    width: 100%;
+    height: 150px;
+}
+
+.flogos-hm6 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    padding-top: 30px;
+}
+
+.flogo-hm6 img {
+    width: 50%;
+    height: 50%;
+    padding: 12px;
+}
+
+.body7-hm6 p {
+    font-family: Roboto;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.hamburger6 {
+    display: none;
+}
+
+
+@media screen and (min-width: 577px) and (max-width: 768px) {
+
+    /* About Section */
+    .body2-hm6 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        margin-top: -30%;
+    }
+
+    .relative-class-hm6 img {
+        width: 50%;
+        margin-top: 50%;
+    }
+
+    .absolute-class-hm6 img {
+        width: 50%;
+        margin: 100% auto;
+    }
+
+    .aboutus-hm6 p {
+        text-align: center;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .aboutus-hm6 h1 {
+        margin-top: 60%;
+    }
+
+    .form-hm6 {
+        width: 90%;
+        max-width: 450px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: auto;
+    }
+
+    .form-content6 {
+        padding: 20px;
+        background-color: rgba(0, 86, 83, 0.85);
+        margin-top: 60px;
+        width: 100%;
+    }
+
+    .form-content6 h1 {
+        font-size: 28px;
+        margin-bottom: 10px;
+        text-align: center;
+    }
+
+    .left-right6 {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .left-hm6 input,
+    .right-hm6 input,
+    textarea {
+        width: 100%;
+        height: 20px;
+        font-size: 14px;
+    }
+
+    textarea {
+        height: 40px;
+    }
+
+    .button2-hm6 {
+        margin-top: 10px;
+        width: 35%;
+        height: 35px;
+        font-size: 14px;
+    }
+
+    .button2-hm6 a {
+        display: block;
+        text-align: center;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    .map-cities6 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .body5-hm6 {
+        height: fit-content;
+    }
+}
+
+/*********MOBILE***********/
+@media screen and (max-width: 576px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .nav-list6 {
+        display: none;
+        flex-direction: column;
+        background-color: white;
+        position: absolute;
+        top: 80px;
+        right: 0;
+        width: 50%;
+        padding: 10px 0;
+        z-index: 999;
+        text-align: center;
+    }
+
+    .nav-list6 a {
+        text-decoration: none;
+        color: black;
+        font-family: Poppins;
+    }
+
+    #menu-toggle:checked~.nav-list6 {
+        display: flex;
+    }
+
+    .hamburger6 {
+        display: block;
+        font-size: 30px;
+        cursor: pointer;
+        top: 25px;
+        right: 20px;
+    }
+
+    .navebar6 {
+        height: auto;
+        width: 100%;
+    }
+
+    .nave-hm6 {
+        height: 320px;
+    }
+
+    .text-hm6 h1 {
+        font-size: 39px;
+        margin-top: -40px;
+    }
+
+    .body2-hm6 {
+        margin-top: -44%;
+    }
+
+    .relative-class-hm6 img {
+        width: 50%;
+        margin-left: 90px;
+        margin-top: 250px;
+    }
+
+    .absolute-class-hm6 img {
+        width: 50%;
+        margin-left: 240px;
+        padding-top: 0;
+        margin-top: 3px;
+    }
+
+    .aboutus-hm6 {
+        padding-right: 0;
+    }
+
+    .aboutus-hm6 h1 {
+        margin-top: 60%;
+        text-align: center;
+    }
+
+    .aboutus-hm6 p {
+        text-align: left;
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    .whymitra-hm6 {
+        margin-top: 55%;
+    }
+
+    .why-sec6 {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: center;
+    }
+
+    .why-sect6 {
+        display: grid;
+        grid-template-columns: auto auto;
+        justify-content: center;
+    }
+
+    .body3-hm6 {
+        max-height: fit-content;
+    }
+
+    .all-service6 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .sec-grid6 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .map-cities6 {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .body5-hm6 {
+        height: fit-content;
+    }
+
+    .form-hm6 {
+        width: 80%;
+        height: 350px;
+        margin: auto;
+    }
+
+    .left-hm6 input {
+        height: 20px;
+        width: 100px;
+    }
+
+    .right-hm6 input {
+        height: 20px;
+        width: 100px;
+    }
+
+    .form-content {
+        padding: 20px;
+    }
+
+    .last-hm6 {
+        height: 80px;
+    }
+
+    .form-hm6 h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .cities1-hm6 {
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+
+    .cities2-hm6 {
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+
+    textarea {
+        width: 100%;
+    }
+
+}
